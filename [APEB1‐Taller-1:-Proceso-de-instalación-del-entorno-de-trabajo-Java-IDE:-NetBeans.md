@@ -1,6 +1,7 @@
 # Datos Académicos
 ---
 > **_Asignatura:_ Introducción a la programación**  
+
 > **_Estudiante:_ Mario Morocho**
 ---
 
