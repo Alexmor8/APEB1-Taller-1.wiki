@@ -5,18 +5,17 @@
 > **_Estudiante:_ Mario Morocho**
 ---
 
-* * * ## **Instalación de lenguaje de alto nivel de: Java** 
----
----
+## **Instalación de lenguaje de alto nivel de: Java** 
+
  
 > **Descargamos el JDK del:**[Repositorio del Oracle](https://www.oracle.com/java/technologies/downloads/)
 ---
 
 * Instalar el JDK:
 
-![Deber](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png)
+![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png)
 
-![Deber](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_2.png)
+![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_2.png)
 
 ![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_3.png)
 
@@ -47,6 +46,20 @@
 ***
 
 # Configuración de uso de Git y GitHub
+
+## Descargamos:[Git](https://git-scm.com/downloads)
+* Escogemos la descarga para la maquina que tengamos:
+    "IMAGEN"
+* Escogemos Git portátil de 64bits:
+     "IMAGEN"
+* Una ves descargado lo ejecutamos:
+     "IMAGEN"
+* Escogemos la carpeta donde queramos que se instale:
+     "IMAGEN"
+* Una ves instalado se abre Git Bash:
+     "IMAGEN" 
+* Una ves Abierto empezamos la configuración:
+
 
 
 
