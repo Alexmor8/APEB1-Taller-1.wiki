@@ -11,20 +11,40 @@
 > **Descargamos el JDK del:**[Repositorio del Oracle](https://www.oracle.com/java/technologies/downloads/)
 ---
 
-* Instalar el JDK:
+* ### Instalar el JDK:
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_2.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_2.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_3.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_3.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_4.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_4.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_6.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_6.png)
 ***
 
-* Instalación de Apache
+* ### ``Instalación de Apache
 
 ![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%201.png)
 
