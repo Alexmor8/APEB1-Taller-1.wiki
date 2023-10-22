@@ -12,7 +12,7 @@
 > **Descargamos el JDK del:**[Repositorio del Oracle](https://www.oracle.com/java/technologies/downloads/)
 ---
 
-* ### Instalar el JDK:
+* Instalar el JDK:
 
 ![Deber](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png)
 
@@ -25,7 +25,7 @@
 ![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_6.png)
 ***
 
-* ### Instalación de Apache
+* Instalación de Apache
 
 ![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%201.png)
 
@@ -45,6 +45,8 @@
 
 ![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_7.png)
 ***
+
+# Configuración de uso de Git y GitHub
 
 
 
