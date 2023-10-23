@@ -5,7 +5,7 @@
 * Escogemos la descarga para la maquina que tengamos:
 
 <p align="center">
-<img width="900"
+<img width="490"
 src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Git%20Bash_2.png?
 raw=true">
 </p> 
@@ -13,7 +13,7 @@ raw=true">
 * Escogemos Git portátil de 64bits:
 
 <p align="center">
-<img width="900"
+<img width="490"
 src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Git%20Bash_3.png?
 raw=true">
 </p> 
