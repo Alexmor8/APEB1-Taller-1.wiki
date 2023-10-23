@@ -12,6 +12,7 @@
 ---
 
 * ### Instalar el JDK:
+
  <p align="left">
 <img width="450"
 src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_1.png?
@@ -44,25 +45,67 @@ raw=true">
 
 ***
 
-* ### ``Instalación de Apache
+* ### Instalación de Apache
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%201.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%201.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%202.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%202.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%203.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%203.png)
+ <p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%205.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%205.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%205.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%206.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%206.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%207.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%207.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache8.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache8.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%208.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/apache%208.png?
+raw=true">
+</p> 
 
-![](https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_7.png)
+<p align="left">
+<img width="450"
+src="https://github.com/Alexmor8/APEB1-Taller-1/blob/main/Screenshot_7.png?
+raw=true">
+</p> 
+
 ***
 
 # Configuración de uso de Git y GitHub
